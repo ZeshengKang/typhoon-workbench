@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:08:19.647612Z",
+ "generated_at": "2026-12-08T11:50:26.698081Z",
  "storms": {
   "92P": {
    "id": "92P",
@@ -7,23 +7,36 @@
    "products": {
     "page": "https://www.weathernerds.org/tc_guidance/WP92.html",
     "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#92P",
-    "bd": "https://data.dapiya.top/history/92P/BD/92P_BD_20261208005020.png",
-    "bw": "https://data.dapiya.top/history/92P/BW/92P_BW_20261208005020.png"
+    "bd": "https://data.dapiya.top/history/92P/BD/92P_BD_20261208112020.png",
+    "bw": "https://data.dapiya.top/history/92P/BW/92P_BW_20261208112020.png"
    },
    "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=92P",
    "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/92P/AI_VIS/92P_AI_VIS.png"
   },
-  "93B": {
-   "id": "93B",
-   "name": "93B",
+  "06B": {
+   "id": "06B",
+   "name": "06B",
    "products": {
-    "page": "https://www.weathernerds.org/tc_guidance/WP93.html",
-    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#93B",
-    "bd": "https://data.dapiya.top/history/93B/BD/93B_BD_20261208004032.png",
-    "bw": "https://data.dapiya.top/history/93B/BW/93B_BW_20261208004032.png"
+    "page": "https://www.weathernerds.org/tc_guidance/WP06.html",
+    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#06B",
+    "bd": "https://data.dapiya.top/history/06B/BD/06B_BD_20261208111032.png",
+    "bw": "https://data.dapiya.top/history/06B/BW/06B_BW_20261208111032.png"
    },
-   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=93B",
-   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/93B/AI_VIS/93B_AI_VIS.png"
+   "adt": {
+    "ci": 2.7,
+    "pressure_hpa": 1009.0,
+    "vmax_kt": 39.0,
+    "final_t": 2.7,
+    "adjusted_t": 2.9,
+    "raw_t": 3.3,
+    "scene": "UNIFORM",
+    "center_temp_c": -36.9,
+    "cloud_region_temp_c": -64.4,
+    "analysis_time": "08 DEC 2026 103000 UTC",
+    "source": "https://tropic.ssec.wisc.edu/real-time/adt/odt06B.html"
+   },
+   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=06B",
+   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/06B/AI_VIS/06B_AI_VIS.png"
   },
   "05S": {
    "id": "05S",
@@ -31,20 +44,20 @@
    "products": {
     "page": "https://www.weathernerds.org/tc_guidance/WP05.html",
     "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#05S",
-    "bd": "https://data.dapiya.top/history/05S/BD/05S_BD_20261208004032.png",
-    "bw": "https://data.dapiya.top/history/05S/BW/05S_BW_20261208004032.png"
+    "bd": "https://data.dapiya.top/history/05S/BD/05S_BD_20261208111032.png",
+    "bw": "https://data.dapiya.top/history/05S/BW/05S_BW_20261208111032.png"
    },
    "adt": {
-    "ci": 6.1,
-    "pressure_hpa": 950.0,
-    "vmax_kt": 117.4,
-    "final_t": 5.6,
-    "adjusted_t": 5.6,
-    "raw_t": 5.6,
+    "ci": 6.4,
+    "pressure_hpa": 944.6,
+    "vmax_kt": 124.6,
+    "final_t": 6.4,
+    "adjusted_t": 6.6,
+    "raw_t": 6.6,
     "scene": "EYE",
-    "center_temp_c": -2.9,
-    "cloud_region_temp_c": -66.8,
-    "analysis_time": "08 DEC 2026 000000 UTC",
+    "center_temp_c": 16.0,
+    "cloud_region_temp_c": -75.0,
+    "analysis_time": "08 DEC 2026 103000 UTC",
     "source": "https://tropic.ssec.wisc.edu/real-time/adt/odt05S.html"
    },
    "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=05S",
