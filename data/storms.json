@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-24T20:50:55.342902Z",
+ "generated_at": "2026-12-25T00:58:28.787691Z",
  "storms": {
-  "08P": {
-   "id": "08P",
-   "name": "08P",
-   "products": {
-    "page": "https://www.weathernerds.org/tc_guidance/WP08.html",
-    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#08P",
-    "bd": "https://data.dapiya.top/history/08P/BD/08P_BD_20261224204825.png",
-    "bw": "https://data.dapiya.top/history/08P/BW/08P_BW_20261224203021.png"
-   },
-   "adt": {
-    "ci": 2.5,
-    "pressure_hpa": 1006.0,
-    "vmax_kt": 35.0,
-    "final_t": 2.1,
-    "adjusted_t": 2.2,
-    "raw_t": 2.2,
-    "scene": "CURVED",
-    "center_temp_c": 15.8,
-    "cloud_region_temp_c": -35.5,
-    "analysis_time": "24 DEC 2026 201021 UTC",
-    "source": "https://tropic.ssec.wisc.edu/real-time/adt/odt08P.html"
-   },
-   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=08P",
-   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/08P/AI_VIS/08P_AI_VIS.png"
-  },
   "96P": {
    "id": "96P",
    "name": "96P",
    "products": {
     "page": "https://www.weathernerds.org/tc_guidance/WP96.html",
     "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#96P",
-    "bd": "https://data.dapiya.top/history/96P/BD/96P_BD_20261224203000.png",
-    "bw": "https://data.dapiya.top/history/96P/BW/96P_BW_20261224203000.png"
+    "bd": "https://data.dapiya.top/history/96P/BD/96P_BD_20261225004000.png",
+    "bw": "https://data.dapiya.top/history/96P/BW/96P_BW_20261225004000.png"
    },
    "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=96P",
    "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/96P/AI_VIS/96P_AI_VIS.png"
+  },
+  "08P": {
+   "id": "08P",
+   "name": "08P",
+   "products": {
+    "page": "https://www.weathernerds.org/tc_guidance/WP08.html",
+    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#08P",
+    "bd": "https://data.dapiya.top/history/08P/BD/08P_BD_20261225004020.png",
+    "bw": "https://data.dapiya.top/history/08P/BW/08P_BW_20261225004020.png"
+   },
+   "adt": {
+    "ci": 2.2,
+    "pressure_hpa": 1007.6,
+    "vmax_kt": 32.0,
+    "final_t": 2.2,
+    "adjusted_t": 2.3,
+    "raw_t": 2.3,
+    "scene": "CURVED",
+    "center_temp_c": 4.3,
+    "cloud_region_temp_c": -27.4,
+    "analysis_time": "25 DEC 2026 001020 UTC",
+    "source": "https://tropic.ssec.wisc.edu/real-time/adt/odt08P.html"
+   },
+   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=08P",
+   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/08P/AI_VIS/08P_AI_VIS.png"
   }
  }
 }
