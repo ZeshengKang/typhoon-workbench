@@ -1,17 +1,30 @@
 {
- "generated_at": "2027-01-02T13:10:57.205096Z",
+ "generated_at": "2027-01-02T18:56:00.633933Z",
  "storms": {
-  "99P": {
-   "id": "99P",
-   "name": "99P",
+  "09P": {
+   "id": "09P",
+   "name": "09P",
    "products": {
-    "page": "https://www.weathernerds.org/tc_guidance/WP99.html",
-    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#99P",
-    "bd": "https://data.dapiya.top/history/99P/BD/99P_BD_20270102125000.png",
-    "bw": "https://data.dapiya.top/history/99P/BW/99P_BW_20270102125000.png"
+    "page": "https://www.weathernerds.org/tc_guidance/WP09.html",
+    "tropical_tidbits": "https://www.tropicaltidbits.com/storminfo/#09P",
+    "bd": "https://data.dapiya.top/history/09P/BD/09P_BD_20270102183000.png",
+    "bw": "https://data.dapiya.top/history/09P/BW/09P_BW_20270102183000.png"
    },
-   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=99P",
-   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/99P/AI_VIS/99P_AI_VIS.png"
+   "adt": {
+    "ci": 2.5,
+    "pressure_hpa": 1010.2,
+    "vmax_kt": 35.0,
+    "final_t": 2.2,
+    "adjusted_t": 2.1,
+    "raw_t": 2.1,
+    "scene": "UNIFORM",
+    "center_temp_c": -47.4,
+    "cloud_region_temp_c": -45.8,
+    "analysis_time": "02 JAN 2027 180000 UTC",
+    "source": "https://tropic.ssec.wisc.edu/real-time/adt/odt09P.html"
+   },
+   "ai_vis_page": "https://ai-vis.dapiya.cn/sat.html?stormid=09P",
+   "ai_vis_latest": "https://data.dapiya.cn/AI-VIS/09P/AI_VIS/09P_AI_VIS.png"
   }
  }
 }
